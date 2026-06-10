@@ -1,0 +1,129 @@
+{
+  "schema_version": "1.0",
+  "description": "北京高考题目结构化数据模板",
+  "fields": {
+    "question_id": {
+      "type": "string",
+      "format": "[YYYY]-[SUBJECT]-[TYPE]-[NUMBER]",
+      "example": "2024-MATH-S-15",
+      "required": true
+    },
+    "year": {
+      "type": "integer",
+      "range": [2014, 2024],
+      "required": true
+    },
+    "subject": {
+      "type": "string",
+      "enum": ["chinese", "mathematics", "english", "physics", "chemistry", "biology", "politics", "history", "geography"],
+      "required": true
+    },
+    "exam_type": {
+      "type": "string",
+      "enum": ["统一高考", "学业水平等级考"],
+      "description": "北京高考分为统一高考（语数英）和等级考（选考科目）"
+    },
+    "question_type": {
+      "type": "string",
+      "enum": ["单选题", "多选题", "填空题", "解答题", "实验题", "论述题", "写作题"],
+      "required": true
+    },
+    "question_number": {
+      "type": "integer",
+      "description": "题号"
+    },
+    "score": {
+      "type": "number",
+      "description": "分值"
+    },
+    "difficulty": {
+      "type": "number",
+      "range": [0, 1],
+      "description": "难度系数，0-1之间，越大越难"
+    },
+    "knowledge_points": {
+      "type": "array",
+      "items": "string",
+      "description": "考查的知识点列表"
+    },
+    "ability_levels": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": ["A1", "A2", "A3", "A4", "A5", "A6"]
+      },
+      "description": "考查的能力层级"
+    },
+    "situation_type": {
+      "type": "string",
+      "enum": ["学科经典", "生活实际", "科技前沿", "社会热点", "文化传承", "跨学科"],
+      "description": "题目情境类型"
+    },
+    "openness": {
+      "type": "number",
+      "range": [0, 1],
+      "description": "开放性程度，0为封闭题，1为完全开放"
+    },
+    "interdisciplinary": {
+      "type": "boolean",
+      "description": "是否跨学科"
+    },
+    "interdisciplinary_subjects": {
+      "type": "array",
+      "items": "string",
+      "description": "涉及的跨学科学科"
+    },
+    "core_literacy": {
+      "type": "array",
+      "items": "string",
+      "description": "对应的核心素养"
+    },
+    "content": {
+      "type": "string",
+      "description": "题目内容（文本）"
+    },
+    "answer": {
+      "type": "string",
+      "description": "参考答案要点"
+    },
+    "scoring_criteria": {
+      "type": "string",
+      "description": "评分标准"
+    },
+    "trend_indicators": {
+      "type": "array",
+      "items": "string",
+      "description": "趋势标签，如['新情境', '开放性', '建模']"
+    },
+    "source": {
+      "type": "string",
+      "description": "题目来源"
+    },
+    "notes": {
+      "type": "string",
+      "description": "备注"
+    }
+  },
+  "example": {
+    "question_id": "2024-MATH-S-19",
+    "year": 2024,
+    "subject": "mathematics",
+    "exam_type": "统一高考",
+    "question_type": "解答题",
+    "question_number": 19,
+    "score": 13,
+    "difficulty": 0.85,
+    "knowledge_points": ["函数", "导数", "不等式", "参数讨论"],
+    "ability_levels": ["A3", "A4", "A5"],
+    "situation_type": "学科经典",
+    "openness": 0.6,
+    "interdisciplinary": false,
+    "core_literacy": ["逻辑推理", "数学建模", "数学运算"],
+    "content": "[题目原文...]",
+    "answer": "[答案要点...]",
+    "scoring_criteria": "[评分标准...]",
+    "trend_indicators": ["多解法", "含参讨论", "构造法"],
+    "source": "2024年北京高考数学试卷",
+    "notes": "本题有多种解法，体现了开放性"
+  }
+}

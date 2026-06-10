@@ -1,0 +1,27 @@
+# 原始数据（体积大/有版权）
+data/raw/*.pdf
+data/raw/*.jpg
+data/raw/*.png
+data/raw/*.docx
+
+# 处理后的中间文件（可重新生成）
+data/processed/temp/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+venv/
+
+# Web
+node_modules/
+dist/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

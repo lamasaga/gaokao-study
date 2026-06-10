@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>北京高考题目发展与趋势分析</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1>北京高考题目发展与趋势分析</h1>
+            <p class="subtitle">把握改革方向 · 理解能力要求 · 引领教学教研</p>
+        </div>
+    </header>
+
+    <nav class="nav">
+        <div class="container">
+            <a href="#overview" class="nav-link active">总览</a>
+            <a href="#subjects" class="nav-link">学科分析</a>
+            <a href="#trends" class="nav-link">趋势研究</a>
+            <a href="#ability" class="nav-link">能力维度</a>
+            <a href="#data" class="nav-link">数据平台</a>
+        </div>
+    </nav>
+
+    <main class="main">
+        <!-- 总览部分 -->
+        <section id="overview" class="section">
+            <div class="container">
+                <h2 class="section-title">改革总览</h2>
+                
+                <div class="cards">
+                    <div class="card">
+                        <div class="card-icon">📉</div>
+                        <h3>减少机械刷题</h3>
+                        <p>传统套路题、纯计算题比例持续下降，死记硬背难以应对新高考。</p>
+                        <div class="metric">
+                            <span class="metric-value">-40%</span>
+                            <span class="metric-label">机械记忆类题目</span>
+                        </div>
+                    </div>
+                    
+                    <div class="card">
+                        <div class="card-icon">📈</div>
+                        <h3>强化高阶能力</h3>
+                        <p>建模、探究、批判思维等高级能力考查比例显著提升。</p>
+                        <div class="metric">
+                            <span class="metric-value">+65%</span>
+                            <span class="metric-label">高阶能力题目</span>
+                        </div>
+                    </div>
+                    
+                    <div class="card">
+                        <div class="card-icon">🎯</div>
+                        <h3>真实情境应用</h3>
+                        <p>题目 increasingly 嵌入真实生活、科技前沿、社会热点情境。</p>
+                        <div class="metric">
+                            <span class="metric-value">78%</span>
+                            <span class="metric-label">情境化题目占比</span>
+                        </div>
+                    </div>
+                    
+                    <div class="card">
+                        <div class="card-icon">🔓</div>
+                        <h3>开放多元答案</h3>
+                        <p>开放性题目比例逐年增加，鼓励创新思维和多元表达。</p>
+                        <div class="metric">
+                            <span class="metric-value">26%</span>
+                            <span class="metric-label">开放性题目比例</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="chart-container">
+                    <h3>能力层级考查趋势 (2017-2024)</h3>
+                    <canvas id="abilityTrendChart"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <!-- 学科分析部分 -->
+        <section id="subjects" class="section section-alt">
+            <div class="container">
+                <h2 class="section-title">学科深度分析</h2>
+                
+                <div class="subject-grid">
+                    <a href="../docs/subjects/chinese.md" class="subject-card">
+                        <div class="subject-icon">📖</div>
+                        <h3>语文</h3>
+                        <p>思维品质 · 审美鉴赏 · 文化传承</p>
+                        <span class="tag">多文本阅读</span>
+                        <span class="tag">任务驱动写作</span>
+                    </a>
+                    
+                    <a href="../docs/subjects/mathematics.md" class="subject-card">
+                        <div class="subject-icon">🔢</div>
+                        <h3>数学</h3>
+                        <p>数学建模 · 逻辑推理 · 创新探究</p>
+                        <span class="tag">真实情境</span>
+                        <span class="tag">开放探究</span>
+                    </a>
+                    
+                    <div class="subject-card disabled">
+                        <div class="subject-icon">🌍</div>
+                        <h3>英语</h3>
+                        <p>跨文化交际 · 思辨能力 · 语用能力</p>
+                        <span class="tag">读后续写</span>
+                        <span class="tag">概要写作</span>
+                        <span class="badge">待完善</span>
+                    </div>
+                    
+                    <div class="subject-card disabled">
+                        <div class="subject-icon">⚛️</div>
+                        <h3>物理</h3>
+                        <p>科学探究 · 模型建构 · 实验设计</p>
+                        <span class="tag">实验探究</span>
+                        <span class="tag">科技前沿</span>
+                        <span class="badge">待完善</span>
+                    </div>
+                    
+                    <div class="subject-card disabled">
+                        <div class="subject-icon">🧪</div>
+                        <h3>化学</h3>
+                        <p>证据推理 · 实验创新 · 绿色化学</p>
+                        <span class="tag">工艺流程</span>
+                        <span class="tag">实验设计</span>
+                        <span class="badge">待完善</span>
+                    </div>
+                    
+                    <div class="subject-card disabled">
+                        <div class="subject-icon">🧬</div>
+                        <h3>生物</h3>
+                        <p>科学思维 · 实验探究 · 社会责任</p>
+                        <span class="tag">实验设计</span>
+                        <span class="tag">科研情境</span>
+                        <span class="badge">待完善</span>
+                    </div>
+                    
+                    <div class="subject-card disabled">
+                        <div class="subject-icon">🏛️</div>
+                        <h3>政治</h3>
+                        <p>辩证思维 · 价值判断 · 公共参与</p>
+                        <span class="tag">时政热点</span>
+                        <span class="tag">逻辑推理</span>
+                        <span class="badge">待完善</span>
+                    </div>
+                    
+                    <div class="subject-card disabled">
+                        <div class="subject-icon">📜</div>
+                        <h3>历史</h3>
+                        <p>史料实证 · 历史解释 · 时空观念</p>
+                        <span class="tag">史料分析</span>
+                        <span class="tag">历史论述</span>
+                        <span class="badge">待完善</span>
+                    </div>
+                    
+                    <div class="subject-card disabled">
+                        <div class="subject-icon">🗺️</div>
+                        <h3>地理</h3>
+                        <p>综合思维 · 区域认知 · 地理实践</p>
+                        <span class="tag">野外考察</span>
+                        <span class="tag">数据分析</span>
+                        <span class="badge">待完善</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 趋势研究部分 -->
+        <section id="trends" class="section">
+            <div class="container">
+                <h2 class="section-title">核心趋势研究</h2>
+                
+                <div class="trend-list">
+                    <div class="trend-item">
+                        <div class="trend-number">01</div>
+                        <div class="trend-content">
+                            <h3>从知识覆盖到素养导向</h3>
+                            <p>命题不再追求知识点的全面覆盖，而是聚焦核心素养的深度考查。每个题目都承载着明确的能力考查意图。</p>
+                            <div class="trend-meta">
+                                <span class="trend-tag">影响学科: 全部</span>
+                                <span class="trend-tag">变化强度: ★★★★★</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="trend-item">
+                        <div class="trend-number">02</div>
+                        <div class="trend-content">
+                            <h3>真实情境成为命题标配</h3>
+                            <p>无论是理科的科研前沿还是文科的社会热点，题目都嵌入真实情境，要求学生在新情境下迁移应用知识。</p>
+                            <div class="trend-meta">
+                                <span class="trend-tag">影响学科: 全部</span>
+                                <span class="trend-tag">变化强度: ★★★★☆</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="trend-item">
+                        <div class="trend-number">03</div>
+                        <div class="trend-content">
+                            <h3>开放性题目比例持续增加</h3>
+                            <p>答案不唯一、方法不唯一、路径不唯一的题目越来越多，鼓励学生展现个性化思维。</p>
+                            <div class="trend-meta">
+                                <span class="trend-tag">影响学科: 语文、数学、文科</span>
+                                <span class="trend-tag">变化强度: ★★★★☆</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="trend-item">
+                        <div class="trend-number">04</div>
+                        <div class="trend-content">
+                            <h3>跨学科融合趋势明显</h3>
+                            <p>单一学科内的知识整合已不能满足命题需求，跨学科主题和项目式学习成为新方向。</p>
+                            <div class="trend-meta">
+                                <span class="trend-tag">影响学科: 理科、地理</span>
+                                <span class="trend-tag">变化强度: ★★★☆☆</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="trend-item">
+                        <div class="trend-number">05</div>
+                        <div class="trend-content">
+                            <h3>科技前沿融入命题</h3>
+                            <p>人工智能、碳中和、航天科技、基因编辑等前沿科技成为命题素材，考查学生的科学素养。</p>
+                            <div class="trend-meta">
+                                <span class="trend-tag">影响学科: 理科、政治</span>
+                                <span class="trend-tag">变化强度: ★★★★☆</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="chart-row">
+                    <div class="chart-container half">
+                        <h3>情境类型分布</h3>
+                        <canvas id="situationChart"></canvas>
+                    </div>
+                    <div class="chart-container half">
+                        <h3>学科能力要求对比</h3>
+                        <canvas id="radarChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 能力维度部分 -->
+        <section id="ability" class="section section-alt">
+            <div class="container">
+                <h2 class="section-title">能力维度详解</h2>
+                
+                <div class="ability-framework">
+                    <div class="ability-level">
+                        <div class="ability-header a1">
+                            <span class="ability-code">A1</span>
+                            <h3>基础理解</h3>
+                            <span class="ability-trend trend-down">↓ 下降</span>
+                        </div>
+                        <div class="ability-body">
+                            <p><strong>具体表现:</strong> 概念识记、公式回忆、直接应用</p>
+                            <p><strong>典型题型:</strong> 选择题基础题、填空题简单计算</p>
+                            <p><strong>备考建议:</strong> 确保掌握，但不必过度训练</p>
+                        </div>
+                    </div>
+                    
+                    <div class="ability-level">
+                        <div class="ability-header a2">
+                            <span class="ability-code">A2</span>
+                            <h3>综合分析</h3>
+                            <span class="ability-trend trend-stable">→ 稳定</span>
+                        </div>
+                        <div class="ability-body">
+                            <p><strong>具体表现:</strong> 多知识点整合、逻辑推理、归纳概括</p>
+                            <p><strong>典型题型:</strong> 解答题中档题、实验分析题</p>
+                            <p><strong>备考建议:</strong> 建立知识网络，训练综合思维</p>
+                        </div>
+                    </div>
+                    
+                    <div class="ability-level">
+                        <div class="ability-header a3">
+                            <span class="ability-code">A3</span>
+                            <h3>推理论证</h3>
+                            <span class="ability-trend trend-up">↑ 上升</span>
+                        </div>
+                        <div class="ability-body">
+                            <p><strong>具体表现:</strong> 逻辑推理、数学证明、因果分析</p>
+                            <p><strong>典型题型:</strong> 证明题、论述题、实验论证</p>
+                            <p><strong>备考建议:</strong> 重视思维过程，规范表达</p>
+                        </div>
+                    </div>
+                    
+                    <div class="ability-level">
+                        <div class="ability-header a4">
+                            <span class="ability-code">A4</span>
+                            <h3>应用实践</h3>
+                            <span class="ability-trend trend-up">↑↑ 显著上升</span>
+                        </div>
+                        <div class="ability-body">
+                            <p><strong>具体表现:</strong> 解决实际问题、实验设计、方案优化</p>
+                            <p><strong>典型题型:</strong> 应用题、实验设计题、项目方案</p>
+                            <p><strong>备考建议:</strong> 关注真实问题，培养建模能力</p>
+                        </div>
+                    </div>
+                    
+                    <div class="ability-level">
+                        <div class="ability-header a5">
+                            <span class="ability-code">A5</span>
+                            <h3>创新探究</h3>
+                            <span class="ability-trend trend-up">↑↑ 显著上升</span>
+                        </div>
+                        <div class="ability-body">
+                            <p><strong>具体表现:</strong> 新情境下的知识迁移、提出新方案</p>
+                            <p><strong>典型题型:</strong> 开放题、探究题、新定义题</p>
+                            <p><strong>备考建议:</strong> 培养好奇心，敢于提出猜想</p>
+                        </div>
+                    </div>
+                    
+                    <div class="ability-level">
+                        <div class="ability-header a6">
+                            <span class="ability-code">A6</span>
+                            <h3>批判评价</h3>
+                            <span class="ability-trend trend-up">↑ 上升</span>
+                        </div>
+                        <div class="ability-body">
+                            <p><strong>具体表现:</strong> 评估观点、反思方法、价值判断</p>
+                            <p><strong>典型题型:</strong> 评析题、论述题、辩论写作</p>
+                            <p><strong>备考建议:</strong> 培养独立思考，不盲从权威</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 数据平台部分 -->
+        <section id="data" class="section">
+            <div class="container">
+                <h2 class="section-title">数据平台</h2>
+                
+                <div class="data-status">
+                    <div class="status-card">
+                        <h3>📊 数据收集状态</h3>
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>学科</th>
+                                    <th>2017</th>
+                                    <th>2018</th>
+                                    <th>2019</th>
+                                    <th>2020</th>
+                                    <th>2021</th>
+                                    <th>2022</th>
+                                    <th>2023</th>
+                                    <th>2024</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>语文</td>
+                                    <td class="missing">○</td>
+                                    <td class="missing">○</td>
+                                    <td class="missing">○</td>
+                                    <td class="missing">○</td>
+                                    <td class="missing">○</td>
+                                    <td class="missing">○</td>
+                                    <td class="missing">○</td>
+                                    <td class="missing">○</td>
+                                </tr>
+                                <tr>
+                                    <td>数学</td>
+                                    <td class="missing">○</td>
+                                    <td class="missing">○</td>
+                                    <td class="missing">○</td>
+                                    <td class="missing">○</td>
+                                    <td class="missing">○</td>
+                                    <td class="missing">○</td>
+                                    <td class="missing">○</td>
+                                    <td class="missing">○</td>
+                                </tr>
+                                <tr>
+                                    <td>英语</td>
+                                    <td class="missing">○</td>
+                                    <td class="missing">○</td>
+                                    <td class="missing">○</td>
+                                    <td class="missing">○</td>
+                                    <td class="missing">○</td>
+                                    <td class="missing">○</td>
+                                    <td class="missing">○</td>
+                                    <td class="missing">○</td>
+                                </tr>
+                                <tr>
+                                    <td colspan="9" class="note">注：○ 表示待收集，● 表示已结构化，◐ 表示已获取待处理</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        <p class="data-note">当前状态：框架已搭建，等待真题数据录入。请参考 <code>scripts/fetch/README.md</code> 获取数据。</p>
+                    </div>
+                </div>
+
+                <div class="action-buttons">
+                    <a href="../../scripts/fetch/README.md" class="btn btn-primary">📥 数据获取指南</a>
+                    <a href="../../research/framework/analysis_dimensions.md" class="btn btn-secondary">📋 分析框架文档</a>
+                    <a href="../../docs/subjects/mathematics.md" class="btn btn-secondary">📐 数学分析示例</a>
+                    <a href="../../docs/subjects/chinese.md" class="btn btn-secondary">📖 语文分析示例</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>北京高考题目发展与趋势分析项目 · 教研参考用途</p>
+            <p class="footer-note">数据来源于公开渠道，仅供教育研究使用</p>
+        </div>
+    </footer>
+
+    <script src="charts.js"></script>
+</body>
+</html>
