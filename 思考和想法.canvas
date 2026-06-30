@@ -1,0 +1,24 @@
+{
+	"nodes":[
+		{"id":"99fbeb6c831a5181","type":"text","text":"## **教学难度 Level**\n\n| 等级     | 对应年龄  | 核心问题               | 能力状态           |\n| ------ | ----- | ------------------ | -------------- |\n| **L1** | 8~9   | AI 能和我一起做什么？       | 感知、好奇、规则       |\n| **L2** | 9~10  | AI 的回答和我的想法有什么不同？  | 提问、比较、简单验证     |\n| **L3** | 10~11 | 我能不能用 AI 做出一个有用作品？ | 创作、协作、项目表达     |\n| **L4** | 11~12 | AI 为什么会认错、说错、做错？   | 数据意识、错误分析、模型边界 |\n| **L5** | 12~14 | 我如何用 AI 解决真实问题？    | 研究、证据、多方视角     |\n| **L6** | 13~15 | 我如何理解并设计 AI 工作流？   | 智能体、流程、系统协作    |\n| **L7** | 14~16 | 我如何用 AI 建立自己的学习系统？ | 元学习、学习 OS、高中衔接 |","x":-100,"y":487,"width":720,"height":400,"color":"4"},
+		{"id":"cea4fedf388f9173","type":"text","text":"# **SDLG** 人工智能框架\n### 教学层级+知识领域+教学难度+教育目的 构建了一门具体的课程框架。一个具体的课程内容可以被这个框架所定位和约束","x":-1080,"y":374,"width":600,"height":227},
+		{"id":"8bcd5ca5156090af","type":"text","text":"## **教学目的 GOAL**\n\n| 编码               | 英文命名         | 中文名称       | 最终能力画像                        |\n| ---------------- | ------------ | ---------- | ----------------------------- |\n| **CITIZEN**      | Citizen      | 负责任的 AI 公民 | 能理解 AI 的社会影响、伦理边界、隐私版权和公平问题   |\n| **MAKER**        | Maker        | AI交互式创作者   | 能用 AI 完成故事、图像、网页、视频、游戏、微课等作品  |\n| **BUILDER**      | Builder      | AI 系统构建者   | 能理解数据、模型、识别、训练、评估和智能体工作机制     |\n| **INVESTIGATOR** | Investigator | AI 辅助研究者   | 能用 AI 分解真实问题、搜集证据、比较视角、形成方案   |\n| **LEARNER**      | Learner      | AI 时代元学习者  | 能用 AI 解释、追问、出题、检验、复盘，建立个人学习系统 |","x":-100,"y":887,"width":900,"height":320,"color":"#ca1616"},
+		{"id":"a230bca549b0efe5","type":"text","text":"##  **知识领域Domain**\n\n|            |          |            |\n| ---------- | -------- | ---------- |\n| 编码         | 英文命名     | 中文含义       |\n| **DATA**   | Data     | 数据与表示      |\n| **MODEL**  | Model    | 机器学习与模式识别  |\n| **LANG**   | Language | 自然语言与大语言模型 |\n| **VISION** | Vision   | 视觉与多模态     |\n| **AGENT**  | Agent    | 智能体与自动化    |\n| **SYSTEM** | System   | 系统评估与伦理工程  |","x":-100,"y":135,"width":540,"height":353,"color":"2"},
+		{"id":"6b4ef8e84dc5a8bc","type":"text","text":"## **教学层级 Stage**\nP1：人工智能史学**Heritage**\nP2：人工智能体验与实践**Praxis**\nP3：人工智能原理与实现**Mechanism**\nP4：人工智能原生的元学习**Metacognition**","x":-100,"y":-80,"width":410,"height":215,"color":"3"},
+		{"id":"09a44c598337bab8","type":"text","text":"\n**Heritage** 强调技术不是凭空出现的，而有历史、社会和价值背景。\n\n**Praxis** 不只是 practice，而是“有目的、有反思的实践”。它比“Experience”更能表达课程不是玩工具，而是在任务中形成能力。\n\n**Mechanism** 强调拆开黑箱，理解数据、模型、训练、评估、智能体和系统。\n\n**Metacognition** 准确对应元学习层：学生不只是完成任务，而是理解自己如何学习、如何判断、如何改进。\n","x":600,"y":-380,"width":560,"height":260},
+		{"id":"f8e4d75860abbfa8","type":"file","file":"docs/ai-general-education/10-G3-G9人工智能通识课程实施大纲.md","x":1100,"y":267,"width":1127,"height":840},
+		{"id":"be851835b2a43fdf","type":"text","text":"所有人都应当具备未来的公民素养，然后根据需要发展为四类不同的工作者；这四类之间并不是非此即彼的，且对于个人发展来说都具备非常大的回报。\nMAKER：目标是文艺工作者\nBUILDER：目标是算法、大模型、计算机\nINVESTIGATOR：目标是研究型学习或者研究型工作\nLEARNER：泛领域的元学习者，支持任何类型的未来发展","x":560,"y":1380,"width":540,"height":200,"color":"6"},
+		{"id":"e5796738c8bce059","type":"text","text":"**人工智能研究的学科分类：** 深度学习、自然语言处理、计算机视觉、逻辑推理、多智能体、机器人学（他们内蕴与Mechanism）","x":1160,"y":-26,"width":455,"height":107}
+	],
+	"edges":[
+		{"id":"8014dcb26a889f8e","fromNode":"6b4ef8e84dc5a8bc","fromSide":"right","toNode":"09a44c598337bab8","toSide":"left"},
+		{"id":"995f4359fc04ed5b","fromNode":"6b4ef8e84dc5a8bc","fromSide":"right","toNode":"e5796738c8bce059","toSide":"left","label":"史学和原理两个部分\n依赖这个知识分类"},
+		{"id":"b2c2d562cf91633b","fromNode":"a230bca549b0efe5","fromSide":"right","toNode":"e5796738c8bce059","toSide":"left","label":"课程的知识领域区别于\n人工智能研究的学科分类"},
+		{"id":"072356ce59fc4a42","fromNode":"99fbeb6c831a5181","fromSide":"right","toNode":"f8e4d75860abbfa8","toSide":"left","label":"不完备"},
+		{"id":"b7ce9502bd71e1fd","fromNode":"cea4fedf388f9173","fromSide":"right","toNode":"6b4ef8e84dc5a8bc","toSide":"left"},
+		{"id":"22581e9620a50e39","fromNode":"cea4fedf388f9173","fromSide":"right","toNode":"a230bca549b0efe5","toSide":"left"},
+		{"id":"0e6586363f7374b2","fromNode":"cea4fedf388f9173","fromSide":"right","toNode":"99fbeb6c831a5181","toSide":"left"},
+		{"id":"74b9bf3ada05d89a","fromNode":"cea4fedf388f9173","fromSide":"right","toNode":"8bcd5ca5156090af","toSide":"left"},
+		{"id":"067161043247cd94","fromNode":"8bcd5ca5156090af","fromSide":"bottom","toNode":"be851835b2a43fdf","toSide":"top","label":"后续学习的路线规划"}
+	]
+}

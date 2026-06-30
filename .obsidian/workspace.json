@@ -1,0 +1,261 @@
+{
+  "main": {
+    "id": "9a234f3c4bee5825",
+    "type": "split",
+    "children": [
+      {
+        "id": "4207f6b290346818",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6006bfcfb8db65a0",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "docs/ai-general-education/10-G3-G9人工智能通识课程实施大纲.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "10-G3-G9人工智能通识课程实施大纲"
+            }
+          },
+          {
+            "id": "89556b5c6d803202",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "docs/ai-general-education/12-人工智能通识课程分类命名体系.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "12-人工智能通识课程分类命名体系"
+            }
+          },
+          {
+            "id": "16f45c8c0ccba484",
+            "type": "leaf",
+            "state": {
+              "type": "canvas",
+              "state": {
+                "file": "思考和想法.canvas",
+                "viewState": {
+                  "x": 573.5,
+                  "y": 600,
+                  "zoom": -1.8769247696424534
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "思考和想法"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "c9653e844545b3e7",
+    "type": "split",
+    "children": [
+      {
+        "id": "07e87e2ef435ae8b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "90f6a5b7ab776d5e",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "cb4909e128369c98",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "a8803cef86861a59",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200,
+    "collapsed": true
+  },
+  "right": {
+    "id": "b75b9e084af178ca",
+    "type": "split",
+    "children": [
+      {
+        "id": "7bc088f2197d4996",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a3d42df18bb4a42b",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "docs/ai-general-education/06-K12人工智能通识课程设计：从标化考试学习方法论反向推导.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "06-K12人工智能通识课程设计：从标化考试学习方法论反向推导 的反向链接列表"
+            }
+          },
+          {
+            "id": "ea45a0e4ed568aa6",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "docs/ai-general-education/02-AI通识教育课程框架.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "02-AI通识教育课程框架 的出链列表"
+            }
+          },
+          {
+            "id": "c5c485125cc093a1",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "aa1acc84f17fbce8",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "ab7b9487056de1ca",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "docs/ai-general-education/02-AI通识教育课程框架.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "02-AI通识教育课程框架 的大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false
+    }
+  },
+  "active": "16f45c8c0ccba484",
+  "lastOpenFiles": [
+    "docs/ai-general-education/12-人工智能通识课程分类命名体系.md",
+    "思考和想法.canvas",
+    "docs/ai-general-education/15-初中人工智能7天夏令营项目方案.md",
+    "docs/ai-general-education/10-G3-G9人工智能通识课程实施大纲.md",
+    "docs/ai-general-education/06-K12人工智能通识课程设计：从标化考试学习方法论反向推导.md",
+    "人工智能结构.canvas",
+    "docs/references/北京高考改革研究资料索引.md",
+    "agents.canvas",
+    "课堂教学效能感知量表.md",
+    "docs/ai-general-education/07-费曼的学生Agent：设计思路与实现角度.md",
+    "docs/ai-general-education/08-MIT问题研究法.md",
+    "docs/ai-general-education/08-MIT问题研究法.txt",
+    "docs/ai-general-education/MIT问题研究法.txt",
+    "课程设计.canvas",
+    "AI学习分类.canvas",
+    "docs/ai-general-education/02-AI通识教育课程框架.md",
+    "docs/ai-general-education/01-AI通识教育作为元学习基础设施.md",
+    "docs/psychology/student-toolkit/01-认知重构：从灾难化到可行化.md",
+    "docs/guides/Python制作数学动画完全指南.md",
+    "docs/guides/Python绘制精美静态数学图像完全指南.md",
+    "docs/framework/AI时代标化考试学习方法论.md",
+    "docs/framework/AI时代高考学习方法论.md",
+    "Pasted image 20260624214730.png",
+    "未命名.md",
+    "docs/psychology/templates/行为激活记录表.md",
+    "docs/essays/AI时代视角下北京高考改革的逆向审视与未来外推.md",
+    "docs/essays/教育的双重映射困境：为什么我们越测量，越远离目标.md",
+    "CLAUDE.md",
+    "docs/ai-general-education/04-AI时代伦理的教育立场碰撞.md",
+    "docs/ai-general-education/04-AI时代伦理的教育立场碰撞.md.tmp.4076.d72fed05062e",
+    "README.md.tmp.4076.ba21c0cdad21",
+    "docs/ai-general-education/README.md.tmp.4076.751657ad511d",
+    "docs/ai-general-education/README.md.tmp.4076.809ea11a9ed1",
+    "docs/ai-general-education/05-三个情境议题中的伦理立场碰撞.md",
+    "docs/ai-general-education/05-三个情境议题中的伦理立场碰撞.md.tmp.4076.82872dda3143",
+    "docs/ai-general-education/03-AI批判素养与伦理教育.md",
+    "README.md.tmp.4076.d07e5591d976",
+    "docs/ai-general-education/README.md.tmp.4076.0af892b4c407",
+    "docs/ai-general-education/README.md.tmp.4076.9baf412c5ba4"
+  ]
+}

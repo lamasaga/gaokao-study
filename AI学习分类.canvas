@@ -1,0 +1,27 @@
+{
+	"nodes":[
+		{"id":"f9e739dde351d044","x":765,"y":240,"width":250,"height":60,"type":"text","text":"P：顺便帮我把相关信息收集并放进去。"},
+		{"id":"84b551de9b27f022","x":725,"y":380,"width":330,"height":100,"type":"text","text":"vibe（氛围） coding （轻量级项目手上快，反馈强，非常上瘾）/ 声明式 or 蓝图 ro 约束 coding （扮演一个软件架构师的角色）"},
+		{"id":"4ec5bffabb77a7aa","x":1180,"y":200,"width":260,"height":141,"type":"text","text":"现在，我们开始一个任务：我需要尽可能全面地收集互联网上的人工智能课程相关的信息。我希望你为我整理为一个excel表格。"},
+		{"id":"15d00ba466a44bfd","x":700,"y":-300,"width":380,"height":320,"type":"text","text":"向量数据库是人工之恩那个大模型的基础组件之一：任意一段知识以高维空间里面的一个向量作为存储方式。比如：“谢老师是男性”，【01、12、33、55、178、00、19、20、33、17……132、39】 700位。有一个开源的工具：最优质的中文向量数据库。放入我们的需要的东西。PROMPT：“我现在需要搭建一个人工智能课程的资料库，用来放置大量的人工智能课程网站、信息和其它相关的信息，并且搭载在我的网站上，方便别人来检索。我需要接入一个LLM，让他也可以检索这个资料库，为我推荐一个技术栈解决这个需求。”"},
+		{"id":"a8257ed474ea6605","x":1203,"y":20,"width":214,"height":114,"type":"text","text":"验证结果：人工验证几个后，把我一个规律性的东西，沉淀位一个skill TO AI"},
+		{"id":"20642c9abb3277a2","x":1520,"y":45,"width":237,"height":65,"type":"text","text":"蒸馏他的知识为一个skill就可以了。"},
+		{"id":"8831e32bc1c7040d","x":670,"y":-540,"width":440,"height":180,"type":"text","text":"还是得说一下：AI编程目前还是有上限的（4月份左右）——能实现一个基本能用的编译器（代码圣杯），相当于谷歌中高级水平的程序员；2万美金的token；AI最擅长就是当一个“库达人”，调用人类程序员做好的各类型的开源工具和库。他让沉睡在github里面的大量优质的工具和代码库被普通人也能用起来了。"},
+		{"id":"1bed2ab7848737d8","x":300,"y":-232,"width":250,"height":185,"type":"text","text":"强底座AI（下限deepseek），默认它能实现绝大多数领域入门级别到初步精通的水平。PROMPT（提示词引导）+RAG（精心准备的向量数据库）"},
+		{"id":"d857718c343bed60","x":-500,"y":-672,"width":620,"height":1065,"type":"text","text":"1、人工智能历史学（介绍、连续性和整体的感受、背景）——前LLM时代和后LLM时代。\n2、体验 应用 —— 让学生熟悉今天的各类型的AI应用：零碎、缺乏整体性；TRAE to do 一个篆刻的RAG检索增强回复（知识库，涵盖了我们垂类的多少多少专业知识）；chat+rag+context（方便的检索、多维度查询功能，一些匹配性的功能）\n3、人工智能的基础实现：6大领域，全是数学和算法。矩阵、逆运算、梯度下降算法、transform、注意力、机器学习的相关知识：聚类、归因、归一化。机器人学——矩阵和三角函数的逆运动学解算，大家都是写代码用PYTHON去算，CNN算法，卷积，就叫人工智能。（后LLM时代，导致他们不是人了，太惨了）\n\n4、不成熟的想法：一种思维模式+workflow（组合和范式）+任意特定领域的知识+元学习（学习学习的能力）—— 被高级的AGENT统一在一个快速反馈的环境之中。\n元学习+思维模式+workflow+“领域知识（代码 or 英语；数学（一个快速的图像生成软件内嵌进工具）；所有社科；）” —— 四个范畴彼此之间是相互促进的。LLM 可以教给你任何东西（初级到中级水平），在一线工作的人转换自己的工作范式。工具改变了学习和工作本身。\n\n有一个孩子通过4这种去学机械臂（机器人学）\n\n一个例子：从LLM到AGENT（1+2+3）—— 我们在本地用ollma搭载了一个大模型（3B），通过一段PY代码，让学生可以和大模型沟通（见到裸大模型，这是我们今天已经在网络环境下见不到的东西）。2、PY中加入一行代码：while：true。 3、加入记忆：3行代码 message = (input1 + output1+ input2 )  4、做一个web，让大模型在web里面而不是终端里面和你对话（chatbox,也就是最初的chatgpt-3.5）5、做一个工具，让大模型可以读取本地的一个.md文档。 6、加入一段代码，让这个web可以在本地进行一个服务器运行的功能，让你的手机扫描二维码就可以和这个大模型沟通。（龙虾的一个招牌行为：用手机控制你的电脑干活）7、现在，你们可以开始畅想，在这个基础上还能做些什么？学生开始在trae里面做agent。这个时代的power：LLM+AGENT+使用者。\n\nharness工程（本质上就是这个过程复杂化后的结果）上面的message 就是 prompt 人类的agent 工程就是越来越复杂的 prompt 1.0，2.0，3.0，4.0 ——  POP（一个破烂版本的下一代思路，具备自改进的能力）\n揭示出延续性：prompt  skill  记忆  多记忆层  广播  plan context  hooks\n我们不开发ai，学这个干嘛？ 我们当下的agent就算不是AGI，也是在为AGI打下基础。对于agent的使用本身会成为下一个时代的windows。人机协同（手机搭载）\n这套东西，本身可以帮助你学习任何东西。23年最时髦、最新潮的工作：prompt工程师：# 角色 XXXXX ## 目的 XXXX…………；langchain  内化在了所有今天的新agent工具里面。\n延续性是存在的—— 4 这套东西帮助你的孩子在高中学习他想学习的任何东西达到最好大学的水平 —— 更新更好的东西怎么学习 —— 人机协同、自我迭代"},
+		{"id":"8ef29edea9f5da10","x":-40,"y":-840,"width":206,"height":60,"type":"text","text":"课程的延续性、发展性"},
+		{"id":"5314c05fb468bea0","x":-252,"y":-780,"width":125,"height":60,"type":"text","text":"家长的焦虑"}
+	],
+	"edges":[
+		{"id":"7c68a0c6fc82c1ca","fromNode":"d857718c343bed60","fromSide":"right","toNode":"1bed2ab7848737d8","toSide":"left"},
+		{"id":"fb20f1f7f99822ad","fromNode":"1bed2ab7848737d8","fromSide":"right","toNode":"15d00ba466a44bfd","toSide":"left"},
+		{"id":"13576a3925ac3557","fromNode":"15d00ba466a44bfd","fromSide":"bottom","toNode":"f9e739dde351d044","toSide":"top"},
+		{"id":"8a44ce44c60bccba","fromNode":"f9e739dde351d044","fromSide":"bottom","toNode":"84b551de9b27f022","toSide":"top"},
+		{"id":"a98c0d2db5506d69","fromNode":"f9e739dde351d044","fromSide":"right","toNode":"4ec5bffabb77a7aa","toSide":"left"},
+		{"id":"46347df5c5ff7a90","fromNode":"4ec5bffabb77a7aa","fromSide":"top","toNode":"a8257ed474ea6605","toSide":"bottom"},
+		{"id":"e114ba99ea8f050d","fromNode":"a8257ed474ea6605","fromSide":"top","toNode":"15d00ba466a44bfd","toSide":"right"},
+		{"id":"795db2c1d45ceac1","fromNode":"a8257ed474ea6605","fromSide":"right","toNode":"20642c9abb3277a2","toSide":"left"},
+		{"id":"60113b0e6ce05de9","fromNode":"d857718c343bed60","fromSide":"top","toNode":"5314c05fb468bea0","toSide":"bottom"},
+		{"id":"788e3da5bcfb5d8b","fromNode":"5314c05fb468bea0","fromSide":"right","toNode":"8ef29edea9f5da10","toSide":"left"}
+	]
+}
